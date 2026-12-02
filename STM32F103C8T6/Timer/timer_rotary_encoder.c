@@ -47,10 +47,12 @@ int main(void)
 	
 	//Update System Core Clock variable
 	SystemCoreClock = 72000000;
-	
+
+	//Enable GPIOA & Timer 2
 	RCC->APB1ENR |= RCC_APB1ENR_TIM2EN;
 	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;
-	
+
+	//Configure PA0, PA1, PA2 as Input Mode.
 	GPIOA->CRL &= ~(0x00000FFF);
 	GPIOA->CRL |= GPIO_CRL_CNF0_1 | GPIO_CRL_CNF1_1 | GPIO_CRL_CNF2_1;
 	GPIOA->ODR |= GPIO_ODR_ODR0 | GPIO_ODR_ODR1 | GPIO_ODR_ODR2;
