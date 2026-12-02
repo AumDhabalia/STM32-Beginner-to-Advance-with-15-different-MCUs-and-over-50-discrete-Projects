@@ -530,7 +530,8 @@ In STM32F103C8T6 _BluePill_ board, there are four timers each containing four ch
 - **Pulse Width Modulation mode** : generates square waves with precise duty cycle for controlling motor rpm, light intensity etc.
 - **One Pulse mode** : generates a pulse of programmable length in response to an event. The event can be either external or internal and the pulse genrated can be either a single programmable length pulse or a pulse train.
 
-Apart from this there are two more timers called **SysTick Timer** and RTCC (**Real Time Clock & Calendar**). SysTick timer is a 24 bit counter used for timekeeping and generating periodic interrupts for RTOS based applications. As for RTCC, it used for timekeeping of _**real world time & date**_.
+Other than these four modes, there are features like synchronization circuit, interrupt/DMA generation mode, encoder mode, hall sensor mode for positioning and trigger input mode.
+Apart from this there are two more timers called _**SysTick Timer**_ and **_RTCC_** (**Real Time Clock & Calendar**). SysTick timer is a 24 bit counter used for timekeeping and generating periodic interrupts for RTOS based applications. As for RTCC, it used for timekeeping of _**real world time & date**_.
 <br>
 
    1. [Blinky with Timer](Timer/timer_blink.c)
