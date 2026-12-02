@@ -1,7 +1,7 @@
 /*
 Project Title : Encoder Interface Mode
 Author : Aum Dhabalia
-Date : 31/03/2025
+Date : 31/09/2026
 This program is for setting timers in encoder interface mode to detect direction and position of a rotary sensor.
 A rotory encoder is interfaced in pullup configuration with PA0 PA1 and global variables are used for storing the
 position and direction of the encoder.
