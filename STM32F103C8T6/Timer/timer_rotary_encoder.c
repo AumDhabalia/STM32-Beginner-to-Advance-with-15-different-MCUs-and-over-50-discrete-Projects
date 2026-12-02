@@ -48,7 +48,7 @@ int main(void)
 	//Update System Core Clock variable
 	SystemCoreClock = 72000000;
 
-	//Enable GPIOA & Timer 2
+	//Enable clock for GPIOA & Timer 2
 	RCC->APB1ENR |= RCC_APB1ENR_TIM2EN;
 	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;
 
@@ -56,8 +56,9 @@ int main(void)
 	GPIOA->CRL &= ~(0x000000FF);
 	GPIOA->CRL |= GPIO_CRL_CNF0_1 | GPIO_CRL_CNF1_1 | GPIO_CRL_CNF2_1;
 	GPIOA->ODR |= GPIO_ODR_ODR0 | GPIO_ODR_ODR1;
-	
-	TIM2->ARR = 0xFFFF; //ARR = 65536
+
+	//Configure Timer 2 in Input Capture Mode.
+	TIM2->ARR = 0xFFFF; //ARR = 65536 -> ARR + 1 = 0x0000 (Overflow)
 	TIM2->CCMR1 |= TIM_CCMR1_CC1S_0 | TIM_CCMR1_CC2S_0; //Capture on TI1 and TI2
     TIM2->CCMR1 |= TIM_CCMR1_IC1F_0 | TIM_CCMR1_IC1F_1 | TIM_CCMR1_IC2F_0 | TIM_CCMR1_IC2F_1; //Input filter = 10
     TIM2->CCER |= TIM_CCER_CC1P; //Capture on falling edge of TI1
