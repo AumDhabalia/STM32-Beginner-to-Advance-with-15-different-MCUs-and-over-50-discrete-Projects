@@ -527,7 +527,7 @@ As per STM32 architecture, it provides numerous timers with different applicatio
 In STM32F103C8T6 _BluePill_ board, there are four timers each containing four channels. Each of these channels can be configured upto four different modes which are
 - **Input Capture mode** : measures time interval between two extenal events.
 - **Output Compare mode** : triggers an event at precise time intervals
-- **Pulse Width Modulation mode** : generates square waves with precise duty cycle for controlling motor rpm, light intensity etc.
+- **Pulse Width Modulation mode** : generates square waves with precise duty cycle for controlling motor rpm, light intensity etc. (Explained in next chapter in detail)
 - **One Pulse mode** : generates a pulse of programmable length in response to an event. The event can be either external or internal and the pulse genrated can be either a single programmable length pulse or a pulse train.
 
 Other than these four modes, there are features like synchronization circuit, interrupt/DMA generation mode, encoder mode, hall sensor mode for positioning and trigger input mode.
