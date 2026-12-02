@@ -537,9 +537,9 @@ Apart from this there are two more timers called _**SysTick Timer**_ and **_RTCC
 
    1. [Blinky with Timer](Timer/timer_blink.c)
    2. Signal Generation using timer
-   3. Input Capture
+   3. Input Capture with Encoder Mode
    4. Multiple sensor reading using timer
-   5. Real-Time Clock
+   5. Real-Time Clock & Calendar
    6. Multi-channel signal generation
    7. SysTick Timer
 ## 5. PWM
